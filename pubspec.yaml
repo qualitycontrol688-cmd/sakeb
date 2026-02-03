@@ -1,0 +1,29 @@
+name: jarvis_hands_free
+description: A hands-free Jarvis assistant with wake word detection.
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  porcupine_flutter: ^3.0.0 # Wake word detection
+  flutter_foreground_task: ^6.1.1 # Background service
+  speech_to_text: ^6.6.0 # Google STT
+  flutter_tts: ^3.8.3 # Text to Speech
+  audioplayers: ^5.2.1 # For Beep sound
+  permission_handler: ^11.1.0 # Permission management
+  google_generative_ai: ^0.4.5 # Gemini API
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/beep.wav
+    - assets/porcupine/ # If using custom wake word models
